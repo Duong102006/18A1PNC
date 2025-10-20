@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<company>
+  <thong_tin>
+    <ten_cong_ty>Công ty TNHH ABC</ten_cong_ty>
+    <giam_doc>Nguyen Van An</giam_doc>
+    <dia_chi>123 Đường Lê Lợi, Quận 1, TP.HCM</dia_chi>
+    <dien_thoai>0909123456</dien_thoai>
+    <ma_so_thue>0312345678</ma_so_thue>
+  </thong_tin>
+</company>

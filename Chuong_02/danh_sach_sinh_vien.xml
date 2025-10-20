@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachSinhVien><SinhVien><MaSV>SV001</MaSV><TenSV>Nguyen Van A</TenSV><NamSinh>2002</NamSinh><Lop>DHKL18A1</Lop><GioiTinh>Nam</GioiTinh></SinhVien><SinhVien><MaSV>SV002</MaSV><TenSV>Tran Thi B</TenSV><NamSinh>2003</NamSinh><Lop>DHKL18A1</Lop><GioiTinh>Nữ</GioiTinh></SinhVien><SinhVien><MaSV>SV003</MaSV><TenSV>Le Van C</TenSV><NamSinh>2002</NamSinh><Lop>DHKL18A1</Lop><GioiTinh>Nam</GioiTinh></SinhVien></DanhSachSinhVien>

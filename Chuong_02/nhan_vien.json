@@ -1,0 +1,38 @@
+{
+    "ten_cong_ty": "Công ty TNHH Đất Việt",
+    "dia_chi": "abc Giải Phóng - Hà Nội",
+    "nhan_vien": [
+        {
+            "ten": "Nguyen Van A",
+            "don_vi": "Đơn vị A1"
+        },
+        {
+            "ten": "Tran Thi B",
+            "don_vi": "Đơn vị A2"
+        },
+        {
+            "ten": "Le Van C",
+            "don_vi": "Đơn vị A1"
+        },
+        {
+            "ten": "Pham Van D",
+            "don_vi": "Đơn vị A3"
+        },
+        {
+            "ten": "Nguyen Thi E",
+            "don_vi": "Đơn vị A2"
+        },
+        {
+            "ten": "Do Van F",
+            "don_vi": "Đơn vị A4"
+        },
+        {
+            "ten": "Tran Van G",
+            "don_vi": "Đơn vị A2"
+        },
+        {
+            "ten": "Bui Thi H",
+            "don_vi": "Đơn vị A3"
+        }
+    ]
+}
